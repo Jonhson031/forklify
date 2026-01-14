@@ -1,8 +1,5 @@
 # Forkify Project 🍴
 
-![Certificate](./certificate.jpg)  
-*Completed Udemy course: "The Complete JavaScript Course 2025: From Zero to Expert!" by Jonas Schmedtmann*
-
 This is my implementation of the **Forkify project**, built **alongside Jonas Schmedtmann** in the Udemy course **“The Complete JavaScript Course 2025: From Zero to Expert!”**.  
 
 > ⚠️ Note: This project was built following the course instructions, but I **coded along myself** and fully understand all the concepts.
