@@ -149,4 +149,3 @@ const init = function () {
   addRecipeView.addHandlerUpload(controlAddRecipe);
 }
 init();
-console.log('Welcome to Forkify App!');
