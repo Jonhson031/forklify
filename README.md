@@ -21,8 +21,7 @@ Forkify is a **recipe search and management app** that allows users to:
 - Bookmark favorite recipes locally
 - Add your own recipes (advanced features)
 - Navigate paginated search results
-- Enjoy a responsive and dynamic interface
-
+  
 ---
 
 ## 💡 What I Learned / Concepts Practiced
